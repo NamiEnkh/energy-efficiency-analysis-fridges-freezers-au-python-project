@@ -1,10 +1,10 @@
- Energy Efficiency of Australian Fridges and Freezers
+ ## Energy Efficiency of Australian Fridges and Freezers
 
-Overview
+## Overview
 
 This analysis examined an open dataset of household fridges and freezers published by data.gov.au to assess energy efficiency, long-term operating costs, and environmental impact. Using Python-based data analysis, the study evaluated how storage capacity, energy consumption, and efficiency metrics interact across appliance models, with the goal of supporting informed consumer choices and evidence-based energy efficiency policy.
 
-Data and approach
+## Data and approach
 
 I used the Australian Government's [Fridges and Freezers dataset](https://data.gov.au/data/dataset/559708e5-480e-4f94-8429-c49571e82761).
 I checked for missing values, duplicates and outliers, compared energy use per
@@ -12,7 +12,7 @@ litre of storage, and used K-means clustering to group appliances by performance
 
 
 
-Key Insights
+## Key Insights
 
 Size alone does not determine energy efficiency
 While larger appliances generally consume more electricity in absolute terms, capacity is not the sole driver of energy use. Models with similar storage volumes often show substantial differences in annual energy consumption, indicating that appliance design and technology play a critical role in efficiency outcomes. This means consumers do not necessarily need to compromise on size to achieve lower energy use.
@@ -32,6 +32,7 @@ Energy consumption differences between models translate directly into carbon emi
 Distinct performance-based product segments exist
 Product segmentation analysis identified clear groupings of appliances based on size, energy use, and efficiency. These segments distinguish between smaller low-consumption units, larger appliances with moderate efficiency, and higher energy-intensity models. This segmentation supports targeted consumer guidance and highlights where efficiency improvements would deliver the greatest impact.
 
- Tools
+ ## Tools
 
 Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn and Google Colab.
+
